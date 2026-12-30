@@ -1,0 +1,454 @@
+/*******************************************************************************
+ * Site design layer: typography, home page, news, publications.
+ * Loaded after the al-folio base styles. Colours live in _themes.scss.
+ ******************************************************************************/
+
+$figure-width: 240px;
+
+// Typography
+
+body {
+  font-family: "Hanken Grotesk", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.post-title {
+  font-size: 2.4rem;
+  line-height: 1.15;
+}
+
+.post article h2 {
+  font-size: 1.5rem;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+}
+
+a:focus-visible,
+button:focus-visible,
+.pub-figure img:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 2px;
+}
+
+// Navbar
+
+.navbar {
+  opacity: 1;
+}
+
+.navbar.navbar-light .navbar-brand {
+  font-weight: 700 !important;
+  letter-spacing: -0.01em;
+}
+
+.navbar.navbar-light .navbar-nav .nav-item .nav-link {
+  color: var(--global-text-color-light);
+  font-weight: 500;
+  padding-left: 0.9rem;
+  padding-right: 0.9rem;
+
+  &:hover {
+    color: var(--global-theme-color);
+  }
+}
+
+.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+  color: var(--global-theme-color);
+  font-weight: 600;
+}
+
+// Home page
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  .post-title {
+    font-size: 3.25rem;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.75rem;
+  }
+
+  .desc {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+
+  .more-info p {
+    display: inline;
+    margin: 0;
+    color: var(--global-text-color-light);
+
+    &:not(:last-child)::after {
+      content: ", ";
+    }
+  }
+
+  .hero-photo {
+    flex: 0 0 200px;
+
+    figure {
+      margin: 0;
+    }
+
+    img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+    }
+  }
+
+  .contact-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin-top: 1.25rem;
+    font-size: 1.5rem;
+    line-height: 1;
+
+    a i::before {
+      color: var(--global-text-color-light);
+    }
+
+    a:hover {
+      text-decoration: none;
+    }
+
+    a:hover i::before {
+      color: var(--global-theme-color);
+    }
+  }
+}
+
+.about-text {
+  max-width: 46rem;
+  font-size: 1.0625rem;
+}
+
+.contact-note {
+  margin-top: 3rem;
+  font-size: 0.8rem;
+
+  p {
+    color: var(--global-text-color-light);
+  }
+}
+
+// News
+
+.news {
+  .news-scroll {
+    max-height: 19rem;
+    overflow-y: auto;
+  }
+
+  .table {
+    margin-bottom: 0;
+  }
+
+  tr {
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  tr:last-child {
+    border-bottom: 0;
+  }
+
+  th,
+  td {
+    padding: 0.6rem 0.5rem 0.6rem 0;
+    font-size: 1rem;
+    color: var(--global-text-color);
+  }
+
+  th {
+    width: 8.5rem;
+    white-space: nowrap;
+    font-weight: 500;
+    color: var(--global-text-color-light);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+// Publications
+
+.pub-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+  }
+
+  li::before {
+    content: "";
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 3px;
+    background-color: var(--venue);
+  }
+}
+
+.publications {
+  margin-top: 1rem;
+
+  h2.bibliography {
+    color: var(--global-text-color);
+    border-top: 0;
+    border-bottom: 2px solid var(--global-text-color);
+    font-size: 1.5rem;
+    text-align: left;
+    padding: 0 0 0.4rem;
+    margin: 3rem 0 0;
+  }
+
+  ol.bibliography li {
+    margin: 0;
+    padding: 1.6rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+
+    &:last-child {
+      border-bottom: 0;
+    }
+  }
+
+  .pub {
+    display: grid;
+    grid-template-columns: $figure-width minmax(0, 1fr);
+    gap: 1.75rem;
+    align-items: start;
+  }
+
+  // Figures keep a white backing in dark mode, as most are drawn on white.
+  .pub-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    max-height: 210px;
+    object-fit: contain;
+    padding: 6px;
+    background-color: #fefefe;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 8px;
+    transition: border-color 0.15s ease;
+  }
+
+  .pub-figure img:hover {
+    border-color: var(--global-theme-color);
+  }
+
+  // Shown until a figure is added for the paper.
+  .pub-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 130px;
+    border: 1px dashed var(--global-divider-color);
+    border-radius: 8px;
+    color: var(--global-text-color-light);
+    font-weight: 600;
+  }
+
+  .pub-body {
+    min-width: 0;
+  }
+
+  .pub-venue {
+    line-height: 1;
+    margin-bottom: 0.5rem;
+
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.6rem;
+      border-radius: 4px;
+      box-shadow: none;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #fefefe;
+      background-color: var(--venue, #34435a);
+      text-decoration: none;
+    }
+
+    .badge a {
+      color: #fefefe;
+    }
+  }
+
+  ol.bibliography li .title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 0.3rem;
+    text-wrap: pretty;
+  }
+
+  ol.bibliography li .author {
+    font-size: 0.95rem;
+
+    a {
+      color: var(--global-text-color);
+      border-bottom: 1px dotted var(--global-text-color-light);
+    }
+
+    a:hover {
+      color: var(--global-theme-color);
+    }
+
+    > em {
+      font-weight: 700;
+      border-bottom: 0;
+    }
+  }
+
+  .periodical,
+  .periodical em {
+    font-size: 0.95rem;
+    color: var(--global-text-color-light);
+  }
+
+  .periodical b,
+  .periodical i {
+    color: var(--global-theme-color);
+    font-weight: 600;
+  }
+
+  ol.bibliography li .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.7rem;
+
+    a.btn {
+      margin: 0;
+      padding: 0.25rem 0.7rem;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      line-height: 1.5;
+      text-transform: none;
+      color: var(--global-text-color);
+    }
+
+    a.btn:hover {
+      color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+    }
+  }
+
+  ol.bibliography li .badges {
+    padding: 0.5rem 0 0;
+  }
+
+  ol.bibliography li .hidden {
+    text-align: left;
+  }
+
+  ol.bibliography li div.abstract.hidden,
+  ol.bibliography li div.abstract.hidden.open {
+    border: 0;
+  }
+
+  ol.bibliography li div.abstract.hidden.open {
+    margin-top: 0.75rem;
+    border-radius: 8px;
+    background-color: var(--global-code-bg-color);
+  }
+
+  ol.bibliography li div.bibtex.hidden.open {
+    margin-top: 0.75rem;
+  }
+}
+
+// CV
+
+.cv .card {
+  box-shadow: none;
+  border-radius: 10px;
+
+  .badge {
+    box-shadow: none;
+  }
+}
+
+// Footer
+
+footer.sticky-bottom .container {
+  color: var(--global-text-color-light);
+}
+
+// Small screens
+
+@media (max-width: 767px) {
+  .hero {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 1.5rem;
+
+    .post-title {
+      font-size: 2.5rem;
+    }
+
+    .hero-photo {
+      flex: none;
+    }
+
+    .hero-photo img {
+      width: 132px;
+      height: 132px;
+    }
+  }
+
+  .publications .pub {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .publications .pub-figure img {
+    width: auto;
+    max-height: 240px;
+  }
+
+  .publications .pub-placeholder {
+    display: none;
+  }
+
+  .news th {
+    width: 6.75rem;
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

@@ -21,7 +21,10 @@
       institution: Imperial College London
       year: Feb '24 - Current
       description:
-        - Summary :- Working on Fairness of medical imaging foundational models and Causal inference.
+        - Summary :- Working on Responsible AI (Uncertainty, Fairness, and Causality) for Medical Image Analysis.
+        - PI :- Prof. Ben Glocker
+        - Funding :- Part of the AI-POD European Union project (Building Trustworthy tools to predict cardiovascular disease).
+        - Mentoring 9 master's and 1 Ph.D. student.
     - title: Research Scientist Intern
       institution: Responsible AI Organization, Meta Inc.
       year: July '22 - Dec. '22
@@ -29,7 +32,7 @@
         - Summary :- Worked on robustness and fairness of foundational models. Developed new learning strategies for improving robustness to spurious correlations and improving fairness.
         - Led to two publications in ECCV 2022 and ICCV 2023 workshops.
     - title: Graduate Research Assistant
-      institution: McGill Univeristy
+      institution: McGill University
       year: Sep. '17 - Aug. '23
       description:
         - Summary :- Worked on Bayesian Deep Learning techniques for medical image analysis on real world clinical neuroimaging datasets.
@@ -73,20 +76,20 @@
   type: time_table
   contents:
     - title: Teaching Assistant
-      institution: McGill Univeristy
+      institution: McGill University
       year: Sep. '19 - Apr. '22
       description:
-        - Course :- Fundamentals of Computer Vision
-        - Sememseters :-  Fall 2019, Winter 2020, Fall 2020, Winter 2021, Fall 2021, Winter 2022
-        - Responsibility :- Delivering tutorials, designing assignments and projects, and weekly office hours.
+        - Course :- Introduction to Computer Vision
+        - Semesters :- Fall 2019, Winter 2020, Fall 2020, Winter 2021, Fall 2021, Winter 2022
+        - Responsibility :- Delivering tutorials and guest lectures, designing assignments and projects, and weekly office hours.
         - Lecturers :- Prof. Tal Arbel and Prof. James Clark
     - title: Teaching Assistant
       institution: IIIT-Hyderabad
       year: Aug. '16 - Nov. '16
       description:
         - Course :- Medical Image Processing
-        - Sememseters :-  Fall 2016
-        - Responsibility :- Delivering tutorials, designing assignments and projects, and weekly office hours.
+        - Semester :- Monsoon 2016
+        - Responsibility :- Delivering tutorials and guest lectures, designing assignments and projects, and weekly office hours.
         - Lecturer :- Prof. Jayanthi Sivaswamy
 
 - title: Honors and Awards
@@ -94,23 +97,27 @@
   contents:
     - title: Awards.
       items:
-        - Outstanding Reviewer Award at MIDL 2024. One of 26 reviewer awardees out of total 300 reviewers.  
-        - Best paper award nominee at MICCAI-2023 (Top 20 papers).
+        - Best paper award at FAIMI workshop MICCAI-2026.
+        - Best paper runner-up award at DeepBreath workshop MICCAI-2026.
+        - Top-10 paper (STAR award) at MICCAI-2023.
         - Best oral presentation award at FAIMI workshop MICCAI-2023.
         - Best paper award at DART workshop MICCAI-2021.
         - Best paper award at UNSURE workshop MICCAI-2019.
-        - Honourable Mention Review Award at MIDL 2022 :- one of 23 reviewer awardees out of total 300 reviewers.
-        - Best Review Award Winner at MIDL 2021. One of 9 review awardees out of total 200 reviewers.
+        - Best Departmental Ph.D. thesis at Electrical and Computer Engineering, McGill University.
+        - Outstanding Reviewer Award at MIDL 2024. One of 26 review awardees out of total 300 reviewers.
+        - Outstanding Reviewer Award at MIDL 2022. One of 23 review awardees out of total 200 reviewers.
+        - Outstanding Reviewer Award at MIDL 2021. One of 9 review awardees out of total 200 reviewers.
     - title: Fellowship.
       items:
         - Research Associate - Trustworthy AI Tools for the Prediction of Obesity Related Vascular Diseases (AI-POD)
+        - UNIQUE travel grant to attend MIDL 2024 conference in Nashville, USA.
         - MEITA Scholarship - McGill Engineering International Doctoral Award, 2017-2020.
         - GREAT Travel Award Graduate Research Enhancement and Travel Award 2018/19 - McGill University, to attend MICCAI-2018.
         - GMA Travel Award Graduate Mobility Award 2018/19 - McGill University, to attend Summer School on Deep Learning And Bayesian Methods - DeepBayes 2018.
         - Financial Aid for Research Assistantship at IIIT Hyderabad - Funded by the prestigious Department of Science and Technology, Govt. of India, under Grant SR/CSRI/194/2013(G)
     - title: News Coverage.
       items:
-        - Master's thesis work on First Indian Brain Atlas was featured in different Indian NEWS outlets like <a href="https://www.indiatoday.in/education-today/latest-studies/story/indians-have-smallest-brains-in-the-world-reveals-iiit-hyderabad-study-1614366-2019-10-31"> India Today </a> , <a href="https://www.thehindu.com/sci-tech/science/indian-brain-is-smaller/article29816444.ece"> The Hindu </a>, <a href="https://www.youtube.com/watch?v=UbwcDfu0sNg"> Times of India </a>, <a href="https://timesofindia.indiatimes.com/city/hyderabad/iiit-h-creates-1st-ever-indian-brain-atlas-to-help-early-disease-diagnosis/articleshow/71797734.cms"> Times of India </a>, <a href="https://www.timesnownews.com/health/article/indian-brain-smaller-in-size-iiit-hyderabad-researchers-create-first-ever-indian-brain-atlas/509130"> Times Now</a>, etc.
+        - Master's thesis work on First Indian Brain Atlas was featured in different Indian NEWS outlets like <a href="https://www.indiatoday.in/education-today/latest-studies/story/indians-have-smallest-brains-in-the-world-reveals-iiit-hyderabad-study-1614366-2019-10-31"> India Today </a> , <a href="https://www.thehindu.com/sci-tech/science/indian-brain-is-smaller/article29816444.ece"> The Hindu </a>, <a href="https://www.youtube.com/watch?v=UbwcDfu0sNg"> Zee News </a>, <a href="https://timesofindia.indiatimes.com/city/hyderabad/iiit-h-creates-1st-ever-indian-brain-atlas-to-help-early-disease-diagnosis/articleshow/71797734.cms"> Times of India </a>, <a href="https://www.timesnownews.com/health/article/indian-brain-smaller-in-size-iiit-hyderabad-researchers-create-first-ever-indian-brain-atlas/509130"> Times Now</a>, <a href="https://www.geo.tv/latest/254097-the-smallest-brains-found-in-india-research-indians-have-the-smallest-brains-study-reveals"> GeoNews </a>, <a href="https://economictimes.indiatimes.com/news/science/indians-have-smaller-brains-reveals-study/articleshow/71800795.cms?from=mdr"> The Economic Times </a>, <a href="https://www.businesstoday.in/latest/trends/story/indian-brain-size-is-smaller-hyderabad-researchers-make-remarkable-finding-235227-2019-10-29"> Business Today </a>, etc.
 
 - title: Other Interests
   type: list

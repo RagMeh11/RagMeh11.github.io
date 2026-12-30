@@ -1,80 +1,80 @@
 "MICCAI":
-  color: "#00369f"
+  color: "#1f4fb8"
 
 "ICCV":
-  color: "#00369f"
+  color: "#1f4fb8"
 
 "ICML":
-  color: "#00369f"
+  color: "#1f4fb8"
 
 "ECCV":
-  color: "#00369f"
+  color: "#1f4fb8"
 
 "NeurIPS":
-  color: "#00369f"
+  color: "#1f4fb8"
 
 "MIDL":
-  color: "#00369f"
+  color: "#1f4fb8"
 
 "ISBI":
-  color: "#00369f"
+  color: "#1f4fb8"
 
 "MELBA":
-  color: "#006600"
+  color: "#0b6b3a"
 
 "TMI":
-  color: "#006600"
+  color: "#0b6b3a"
 
 "TMLR":
-  color: "#006600"
+  color: "#0b6b3a"
 
 "JMI":
-  color: "#006600"
+  color: "#0b6b3a"
 
 "NI":
-  color: "#006600"
+  color: "#0b6b3a"
 
 "FAIMI":
-  color: "#eb9834"
+  color: "#a85508"
 
 "OODCV":
-  color: "#eb9834"
+  color: "#a85508"
 
 "RCV":
-  color: "#eb9834"
+  color: "#a85508"
 
 "UNSURE":
-  color: "#eb9834"
+  color: "#a85508"
 
 "SASHIMI":
-  color: "#eb9834"
+  color: "#a85508"
 
 "DART":
-  color: "#eb9834"
+  color: "#a85508"
 
 "DLF":
-  color: "#eb9834"
+  color: "#a85508"
 
 "BraTS-C":
-  color: "#eb9834"
+  color: "#a85508"
 
 "MICCAI-w":
-  color: "#eb9834"
+  color: "#a85508"
 
 "ICCV-w":
-  color: "#eb9834"
+  color: "#a85508"
 
 "ECCV-w":
-  color: "#eb9834"
+  color: "#a85508"
 
 "MICCAI-c":
-  color: "#eb9834"
+  color: "#a85508"
 
 "Thesis":
-  color: "#eb3434"
+  color: "#b3261e"
 
 "PrePrint":
-  color: "#a31c9c"
+  color: "#83249b"
 
 "Book":
-  color: "#0ca3c2"
+  color: "#0b7288"
