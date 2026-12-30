@@ -119,6 +119,95 @@
       items:
         - Master's thesis work on First Indian Brain Atlas was featured in different Indian NEWS outlets like <a href="https://www.indiatoday.in/education-today/latest-studies/story/indians-have-smallest-brains-in-the-world-reveals-iiit-hyderabad-study-1614366-2019-10-31"> India Today </a> , <a href="https://www.thehindu.com/sci-tech/science/indian-brain-is-smaller/article29816444.ece"> The Hindu </a>, <a href="https://www.youtube.com/watch?v=UbwcDfu0sNg"> Zee News </a>, <a href="https://timesofindia.indiatimes.com/city/hyderabad/iiit-h-creates-1st-ever-indian-brain-atlas-to-help-early-disease-diagnosis/articleshow/71797734.cms"> Times of India </a>, <a href="https://www.timesnownews.com/health/article/indian-brain-smaller-in-size-iiit-hyderabad-researchers-create-first-ever-indian-brain-atlas/509130"> Times Now</a>, <a href="https://www.geo.tv/latest/254097-the-smallest-brains-found-in-india-research-indians-have-the-smallest-brains-study-reveals"> GeoNews </a>, <a href="https://economictimes.indiatimes.com/news/science/indians-have-smaller-brains-reveals-study/articleshow/71800795.cms?from=mdr"> The Economic Times </a>, <a href="https://www.businesstoday.in/latest/trends/story/indian-brain-size-is-smaller-hyderabad-researchers-make-remarkable-finding-235227-2019-10-29"> Business Today </a>, etc.
 
+- title: Invited Talks
+  type: time_table
+  contents:
+    - title: "Fantastic Counterfactuals and how to utilize them for medical image analysis"
+      institution: "Danish Pioneer Centre for AI, Technical University of Denmark, Copenhagen, Denmark"
+      year: "Jan. 2027"
+      description:
+        - "Invited by :- Prof. Aasa Feragen"
+    - title: "Fantastic Counterfactuals and how to utilize them for medical image analysis"
+      institution: "ELLIS Manchester Summer School, University of Manchester, Manchester, UK"
+      year: "July 2026"
+      description:
+        - "Invited by :- Prof. Magnus Rattray"
+    - title: "Towards safe and trustworthy AI for Medical Image Analysis"
+      institution: "GE Healthcare, Bangalore, Karnataka, India"
+      year: "June 2026"
+      description:
+        - "Invited by :- Prof. Sriram Krishnamurthy"
+    - title: "Towards safe and trustworthy AI for Medical Image Analysis"
+      institution: "University of Alberta, Edmonton, Alberta, Canada"
+      year: "Oct. 2025"
+      description:
+        - "Invited by :- Prof. Yunwei (Ryan) Li"
+    - title: "Towards safe and trustworthy AI for Medical Image Analysis"
+      institution: "Polytechnique Montreal, Montreal, Quebec, Canada"
+      year: "Sep. 2025"
+      description:
+        - "Invited by :- Prof. Herve Lombaert"
+    - title: "Towards safe and trustworthy AI for Medical Image Analysis"
+      institution: "McGill University, Montreal, Quebec, Canada"
+      year: "Sep. 2025"
+      description:
+        - "Invited by :- Prof. Tal Arbel"
+    - title: "Towards safe and trustworthy AI for Medical Image Analysis"
+      institution: "University of Alberta, Edmonton, Alberta, Canada"
+      year: "Aug. 2025"
+      description:
+        - "Invited by :- Dr. Derek Emery"
+    - title: "Explainable AI and its application in Healthcare"
+      institution: "Nirma University, Ahmedabad, Gujarat, India"
+      year: "Sep. 2023"
+      description:
+        - "Invited by :- Prof. Rupal Kapdi"
+    - title: "Towards Trustworthy AI for Medical Image Analysis"
+      institution: "GE Healthcare, Bangalore, Karnataka, India"
+      year: "Sep. 2023"
+      description:
+        - "Invited by :- Dr. Sudhanya Chatterjee"
+    - title: "Towards trustworthy machine learning models for medical image analysis"
+      institution: "Cornell Tech, New York, NY, USA"
+      year: "Aug. 2023"
+      description:
+        - "Invited by :- Prof. Mert Sabuncu"
+    - title: "Towards trustworthy machine learning models for medical image analysis"
+      institution: "Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA"
+      year: "Aug. 2023"
+      description:
+        - "Invited by :- Prof. Adrian Dalca"
+    - title: "Towards Trustworthy models for Medical Image analysis"
+      institution: "Imperial College London, London, UK"
+      year: "July 2023"
+      description:
+        - "Invited by :- Prof. Ben Glocker"
+    - title: "Towards Trustworthy and Fair Medical Image Analysis Models"
+      institution: "Centre for Visual Information Technology (CVIT) seminar series, International Institute of Information Technology (IIIT) - Hyderabad, India"
+      year: "May 2023"
+      description:
+        - "Invited by :- Prof. Jayanthi Sivaswamy"
+    - title: "Towards Trustworthy and Fair Machine Learning Models: A medical image analysis study"
+      institution: "Meta Inc., Menlo Park, CA, USA"
+      year: "Mar. 2023"
+      description:
+        - "Invited by :- Dr. Tal Hassner"
+    - title: "Towards Trustworthy and Fair Medical Image Analysis Models"
+      institution: "Johns Hopkins University (JHU), Baltimore, MD, USA"
+      year: "Mar. 2023"
+      description:
+        - "Invited by :- Arunkumar Kannan"
+    - title: "Modeling, Propagating, &amp; Evaluating Uncertainties in DL models for Medical Image Analysis"
+      institution: "Brigham &amp; Women's Hospital, Harvard Medical School, Boston, USA"
+      year: "Jan. 2023"
+      description:
+        - "Invited by :- Prof. Yogesh Rathi"
+    - title: "Modeling &amp; Propagating Uncertainties in ML models for MRI of patients with brain tumour"
+      institution: "Brain Tumour Research Seminar Series at MNI, Montreal, Canada"
+      year: "Apr. 2021"
+      description:
+        - "Invited by :- Theresa Degenhard"
+
 - title: Other Interests
   type: list
   contents:
