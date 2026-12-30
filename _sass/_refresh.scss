@@ -191,6 +191,54 @@ button:focus-visible,
 
 // Publications
 
+// Citation counts (_data/citations.yml)
+.cite-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 2rem;
+  margin: 1.25rem 0 0;
+
+  dl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem clamp(0.9rem, 4vw, 2rem);
+    margin: 0;
+  }
+
+  dl > div {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: baseline;
+    gap: 0.4rem;
+  }
+
+  dt {
+    font-size: 0.95rem;
+    font-weight: 400;
+  }
+
+  dd {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+  }
+}
+
+.publications .pub-cites {
+  align-self: center;
+  margin-left: 0.4rem;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
 // Search and filters (assets/js/publication_filter.js)
 .pub-filter {
   margin: 1.25rem 0 0;
@@ -252,30 +300,14 @@ button:focus-visible,
   padding: 0 0.8rem;
   font: inherit;
   font-size: 0.9rem;
-  color: var(--global-text-color);
-  background-color: transparent;
-  border: 1px solid var(--global-divider-color);
+  color: #fff;
+  background-color: var(--venue);
+  border: 1px solid var(--venue);
   border-radius: 8px;
   cursor: pointer;
 
-  &::before {
-    content: "";
-    width: 0.75rem;
-    height: 0.75rem;
-    border-radius: 3px;
-    background-color: var(--venue);
-  }
-
-  &.pub-chip-icon {
-    --venue: #34435a;
-
-    &::before {
-      content: none;
-    }
-  }
-
   &:hover {
-    border-color: var(--global-text-color-light);
+    filter: brightness(1.12);
   }
 
   &:focus-visible {
@@ -283,14 +315,21 @@ button:focus-visible,
     outline-offset: 2px;
   }
 
-  &[aria-pressed="true"] {
-    color: #fff;
-    background-color: var(--venue);
-    border-color: var(--venue);
+  // Once a type is selected, the other types drop to a coloured outline.
+  .has-type &[data-filter="type"][aria-pressed="false"] {
+    color: var(--global-text-color);
+    background-color: transparent;
+  }
 
-    &::before {
-      background-color: #fff;
-    }
+  // Award and Oral are not types, so they stay neutral until selected.
+  &.pub-chip-icon {
+    --venue: #34435a;
+  }
+
+  &.pub-chip-icon[aria-pressed="false"] {
+    color: var(--global-text-color);
+    background-color: transparent;
+    border-color: var(--global-text-color-light);
   }
 }
 

@@ -5,11 +5,14 @@ title: Publications
 description:
 nav: true
 nav_order: 2
+show_citations: true # counts in _data/citations.yml, refreshed by bin/update_citations.py
 ---
 <!-- _pages/publications.md -->
 
 <div>For full publication list with citations visit my <a href="https://scholar.google.com/citations?user=fM3bx6AAAAAJ">Google Scholar</a> profile. Select a figure to enlarge it.</div>
 
+
+{% include citation_summary.html %}
 
 {% include publication_filter.html %}
 

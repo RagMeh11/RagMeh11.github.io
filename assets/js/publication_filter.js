@@ -51,6 +51,8 @@
     var highlights = pressed("highlight");
     var shown = 0;
 
+    form.classList.toggle("has-type", types.length > 0);
+
     entries.forEach(function (e) {
       var match =
         (!types.length || types.indexOf(e.type) !== -1) &&
