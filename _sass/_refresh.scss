@@ -49,8 +49,20 @@ button:focus-visible,
 }
 
 .navbar.navbar-light .navbar-brand {
+  display: inline-flex;
+  align-items: center;
   font-weight: 700 !important;
   letter-spacing: -0.01em;
+}
+
+.brand-logo {
+  width: auto;
+  height: 40px;
+  margin-right: 0.6rem;
+}
+
+html[data-theme="dark"] .brand-logo {
+  filter: invert(1);
 }
 
 .navbar.navbar-light .navbar-nav .nav-item .nav-link {
