@@ -1,0 +1,25 @@
+<!-- Search and filters for the publications page. Shown by assets/js/publication_filter.js; without JavaScript the plain legend stays. -->
+<form class="pub-filter" id="pub-filter" role="search" aria-label="Filter publications" hidden>
+  <div class="pub-filter-row">
+    <input type="search" id="pub-search" class="pub-search" placeholder="Search title, author, venue or abstract" aria-label="Search publications" autocomplete="off" spellcheck="false">
+    <select id="pub-year" class="pub-year" aria-label="Year">
+      <option value="">All years</option>
+    </select>
+  </div>
+  <div class="pub-filter-row" role="group" aria-label="Publication type and highlights">
+    <button type="button" class="pub-chip" data-filter="type" data-value="conference" aria-pressed="false" style="--venue: #1f4fb8">Conference</button>
+    <button type="button" class="pub-chip" data-filter="type" data-value="journal" aria-pressed="false" style="--venue: #0b6b3a">Journal</button>
+    <button type="button" class="pub-chip" data-filter="type" data-value="workshop" aria-pressed="false" style="--venue: #a85508">Workshop</button>
+    <button type="button" class="pub-chip" data-filter="type" data-value="thesis" aria-pressed="false" style="--venue: #b3261e">Thesis</button>
+    <button type="button" class="pub-chip" data-filter="type" data-value="preprint" aria-pressed="false" style="--venue: #83249b">Preprint</button>
+    <button type="button" class="pub-chip" data-filter="type" data-value="book" aria-pressed="false" style="--venue: #0b7288">Book</button>
+    <span class="pub-filter-divider" aria-hidden="true"></span>
+    <button type="button" class="pub-chip pub-chip-icon" data-filter="highlight" data-value="award" aria-pressed="false"><i class="fa-solid fa-trophy" aria-hidden="true"></i>Award</button>
+    <button type="button" class="pub-chip pub-chip-icon" data-filter="highlight" data-value="oral" aria-pressed="false"><i class="fa-solid fa-file-powerpoint" aria-hidden="true"></i>Oral</button>
+  </div>
+  <div class="pub-filter-status">
+    <span id="pub-count" role="status"></span>
+    <button type="button" class="pub-clear" id="pub-clear" hidden>Clear filters</button>
+  </div>
+</form>
+<script defer src="{{ '/assets/js/publication_filter.js' | relative_url | bust_file_cache }}"></script>

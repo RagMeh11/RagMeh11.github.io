@@ -1,80 +1,107 @@
 "MICCAI":
   color: "#1f4fb8"
+  type: conference
 
 "ICCV":
   color: "#1f4fb8"
+  type: conference
 
 "ICML":
   color: "#1f4fb8"
+  type: conference
 
 "ECCV":
   color: "#1f4fb8"
+  type: conference
 
 "NeurIPS":
   color: "#1f4fb8"
+  type: conference
 
 "MIDL":
   color: "#1f4fb8"
+  type: conference
 
 "ISBI":
   color: "#1f4fb8"
+  type: conference
 
 "MELBA":
   color: "#0b6b3a"
+  type: journal
 
 "TMI":
   color: "#0b6b3a"
+  type: journal
 
 "TMLR":
   color: "#0b6b3a"
+  type: journal
 
 "JMI":
   color: "#0b6b3a"
+  type: journal
 
 "NI":
   color: "#0b6b3a"
+  type: journal
 
 "FAIMI":
   color: "#a85508"
+  type: workshop
 
 "OODCV":
   color: "#a85508"
+  type: workshop
 
 "RCV":
   color: "#a85508"
+  type: workshop
 
 "UNSURE":
   color: "#a85508"
+  type: workshop
 
 "SASHIMI":
   color: "#a85508"
+  type: workshop
 
 "DART":
   color: "#a85508"
+  type: workshop
 
 "DLF":
   color: "#a85508"
+  type: workshop
 
 "BraTS-C":
   color: "#a85508"
+  type: workshop
 
 "MICCAI-w":
   color: "#a85508"
+  type: workshop
 
 "ICCV-w":
   color: "#a85508"
+  type: workshop
 
 "ECCV-w":
   color: "#a85508"
+  type: workshop
 
 "MICCAI-c":
   color: "#a85508"
+  type: workshop
 
 "Thesis":
   color: "#b3261e"
+  type: thesis
 
 "PrePrint":
   color: "#83249b"
+  type: preprint
 
 "Book":
   color: "#0b7288"
+  type: book

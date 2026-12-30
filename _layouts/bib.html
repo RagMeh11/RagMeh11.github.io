@@ -2,7 +2,15 @@
 ---
 <!-- _layouts/bib.html -->
       {%- assign venue = site.data.venues[entry.abbr] -%}
-      <div class="pub"{% if venue.color %} style="--venue: {{ venue.color }}"{% endif %}>
+      {%- comment -%} data-* attributes feed the search and filters in assets/js/publication_filter.js {%- endcomment -%}
+      {%- capture pub_search -%}
+        {{ entry.title }} {% for author in entry.author_array %}{{ author.first }} {{ author.last }} {% endfor %}{{ entry.booktitle }} {{ entry.journal }} {{ entry.school }} {{ entry.abbr }} {{ entry.year }} {{ entry.hnote }} {{ entry.onote }}
+      {%- endcapture -%}
+      {%- capture pub_highlights -%}
+        {%- if entry.hnote contains 'Award' %}award {% endif -%}
+        {%- if entry.onote contains 'Oral' %}oral{% endif -%}
+      {%- endcapture -%}
+      <div class="pub" data-type="{{ venue.type }}" data-year="{{ entry.year }}" data-highlights="{{ pub_highlights | strip }}" data-search="{{ pub_search | strip_html | normalize_whitespace | escape }}"{% if venue.color %} style="--venue: {{ venue.color }}"{% endif %}>
         {%- if site.enable_publication_thumbnails %}
         <!-- Figure: set preview={file} in papers.bib, file in assets/img/publication_preview/ -->
         <div class="pub-figure">

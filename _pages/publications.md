@@ -11,6 +11,8 @@ nav_order: 2
 <div>For full publication list with citations visit my <a href="https://scholar.google.com/citations?user=fM3bx6AAAAAJ">Google Scholar</a> profile. Select a figure to enlarge it.</div>
 
 
+{% include publication_filter.html %}
+
 <ul class="pub-legend">
   <li style="--venue: #1f4fb8">Conference</li>
   <li style="--venue: #0b6b3a">Journal</li>
